@@ -1,17 +1,51 @@
-# app_estudos
+# QuestNoter
 
-A new Flutter project.
+Aplicativo de estudos e anotações com gamificação. Registre o que você estuda, acompanhe seu progresso e mantenha a constância com pontos, ofensiva diária e conquistas.
 
-## Getting Started
+**Demo:** https://questnoter-peach.vercel.app
 
-This project is a starting point for a Flutter application.
+Projeto da disciplina de Programação Mobile (Ciência da Computação, Univértix), apresentado na Semana da Informática.
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidades
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Anotações:** estudos, ideias, artigos e projetos organizados em um só lugar
+- **Tarefas:** crie e conclua tarefas ligadas aos seus estudos
+- **Gamificação:** pontos ao criar anotações e concluir tarefas, ofensiva diária e conquistas
+- **Gráficos de progresso:** acompanhe sua evolução ao longo do tempo
+- **Parte social:** publicar anotações, conquistas e ideias, seguir outros usuários, curtir e comentar
+- **Temas claro e escuro** (Material 3)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tecnologias
+
+- Flutter e Dart
+- Provider (gerenciamento de estado)
+- SQLite (sqflite) para dados locais
+- fl_chart (gráficos)
+- Supabase (autenticação e banco de dados na nuvem)
+- Deploy web na Vercel
+
+## Como rodar
+
+Pré-requisito: [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado.
+
+```bash
+git clone https://github.com/ArthurM749/app_estudos.git
+cd app_estudos
+flutter pub get
+flutter run
+```
+
+Para rodar no navegador: `flutter run -d chrome`.
+
+## Capturas de tela
+
+<!-- ![Tela inicial](assets/imagens/tela_inicial.png) -->
+
+## Equipe
+
+Projeto em grupo de 4 pessoas.
+
+- **Arthur Moura Freitas:** liderança do projeto, telas, widgets e gráficos
+- **Tiago Mendes:** banco de dados e autenticação
+- **Hugo Medeiros:** Banner e apresentação
+- **Henry:** Apresentação
